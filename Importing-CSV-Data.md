@@ -1,0 +1,53 @@
+The script generates a directory */data* containing *.csv* files for each form with the appropriate column headers required to upload non-imaging data into XNAT. You can paste your data into the *csv* files and upload into XNAT via the UI. 
+
+## Create Subjects:
+
+You need the columns. Not all are required. Only ID, label and ID (last) are required, for example:
+
+```
+| ID | group | label | src | initials |
+|----|-------|-------|-----|----------|
+s1,,s1,,
+s2,,s2,,
+s3,,s3,,
+```
+
+IDs need to be unique across the XNAT site, while label must be unique within a project.
+
+[create_subjects.csv](uploads/fd25c2696a5cd2063047389d3a7d9a4c/create_subjects.csv)
+
+
+## Upload CSV for forms:
+
+- Log into XNAT and select *Upload/Spreadsheet*.
+- You must select the form you wish to upload data, or select a previously used form. You may have to click on *Show All*.
+- Label the template - give it a recognizable name.
+- click on *Submit*
+
+![non-imaging_wiki_image1](uploads/cde26272a841f052763039c7482a44f9/non-imaging_wiki_image1.png)
+
+Click on all the columns that appear in the corresponding *csv* file template:
+- (subject-level forms) select every field up to *subject_ID*. The rest are not required.
+- (session-level forms) select every field up to the . The rest are not required. 
+- click on *Submit* at the bottom.
+
+At the next screen, click on Browse, select your filled in csv file, and click on *Upload*. Select your project from the dropdown menu at the bottom of the screen. 
+
+![non-imaging_wiki_image2](uploads/a48fdeb6901ffd75675e8c6cd52f3078/non-imaging_wiki_image2.png)
+
+
+**Subject-level forms:**
+
+For forms use the format:
+
+`ID, [data type names..], subject_ID`
+
+ID are the form label. Subject_id is the subject the form belongs to. The subject must exist beforehand.
+
+Ensure the data types match (for example, int, boolean, string). This is especially true for Dropdown menus etc. 
+
+
+**Session-level forms:**
+
+
+
