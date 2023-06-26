@@ -24,7 +24,8 @@ IDs need to be unique across the XNAT site, while label must be unique within a 
 - Label the template - give it a recognizable name.
 - click on *Submit*
 
-![non-imaging_wiki_image1](uploads/cde26272a841f052763039c7482a44f9/non-imaging_wiki_image1.png)
+<img width="351" alt="non-imaging_wiki_image1" src="https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/d9e80cd1-26ad-488f-93a8-be8614cfc181">
+
 
 Click on all the columns that appear in the corresponding *csv* file template:
 - (subject-level forms) select every field up to *subject_ID*. The rest are not required.
@@ -33,7 +34,7 @@ Click on all the columns that appear in the corresponding *csv* file template:
 
 At the next screen, click on Browse, select your filled in csv file, and click on *Upload*. Select your project from the dropdown menu at the bottom of the screen. 
 
-![non-imaging_wiki_image2](uploads/a48fdeb6901ffd75675e8c6cd52f3078/non-imaging_wiki_image2.png)
+<img width="494" alt="non-imaging_wiki_image2" src="https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/d38f70c3-9bda-4dbc-8403-70d50cff056a">
 
 
 **Subject-level forms:**
