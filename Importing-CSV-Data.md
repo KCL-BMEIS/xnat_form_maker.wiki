@@ -2,11 +2,10 @@ The script generates a directory */data* containing *.csv* files for each form w
 
 ## Create Subjects:
 
-You need the columns. Not all are required. Only ID, label and ID (last) are required, for example:
+You need the columns. Not all are required. Only ID and label are required, for example:
 
 ```
-| ID | group | label | src | initials |
-|----|-------|-------|-----|----------|
+ID,group,label,src,initials
 s1,,s1,,
 s2,,s2,,
 s3,,s3,,
