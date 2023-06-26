@@ -50,8 +50,10 @@ ubuntu/debian: sudo apt install python3 python3-pip dos2unix && pip3 install ope
 
 * Download the scripts:
 
+Download as a zip file and unzip or:
+
 ```
-git clone https://gitlab.com/KCL-BMEIS/Data-Analytics/xnat-form-maker.git // GET THE FORM-MAKER
+git clone https://github.com/KCL-BMEIS/xnat_form_maker.git // GET THE FORM-MAKER
 cd xnat-form-maker
 ```
 
