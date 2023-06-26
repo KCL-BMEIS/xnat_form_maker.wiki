@@ -13,8 +13,6 @@ s3,,s3,,
 
 IDs need to be unique across the XNAT site, while label must be unique within a project.
 
-[create_subjects.csv](uploads/fd25c2696a5cd2063047389d3a7d9a4c/create_subjects.csv)
-
 
 ## Upload CSV for forms:
 
