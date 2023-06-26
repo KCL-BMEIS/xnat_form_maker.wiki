@@ -2,7 +2,8 @@
 
 Open a template xlsx file. Select sheet FormDetails. Fill in the schema name at the top (in red). Schema names, datanames and subnames must conform to the [XML Namespace Specification](https://learn.microsoft.com/en-us/previous-versions/dotnet/netframework-4.0/ms256118(v=vs.100)?redirectedfrom=MSDN): *No Spaces or underscores, dashes or any special characters can be used and names cannot start with numbers.* In the example below, the schema name is *wikidemo*. This will be used to store tables in the XNAT database and the generated plugin will be named after this.
 
-![formdetails_formmaker_demo](uploads/738966665526e1fd6f4c49cd66e7cc31/formdetails_formmaker_demo.png)
+![formdetails_formmaker_demo2](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/a3bf3e64-e5dc-4985-8dd2-b38b68212aa5)
+
 
 *Figure 1: FormDetails Sheet*
 
@@ -16,7 +17,7 @@ If you would like the menu item to only appear in certain projects, fill in *B2*
 
 ## Filling in Form sheets:
 
-The form sheets describe the questions - the form elements and whether they are dropdown menus, text boxes, date boxes etc. The form elements are in the same order as they are listed in the spreadhsheet. Therefore sections in the XNAT form must be grouped together in the spreadsheet.
+The form sheets describe the questions - the form elements and whether they are dropdown menus, text boxes, date boxes etc. The form elements are in the same order as they are listed in the spreadsheet. Therefore sections in the XNAT form must be grouped together in the spreadsheet.
 
 There is a limit of 500 questions per form. If you require more, consider using *subforms*, described at the end of the page.
 
@@ -44,7 +45,7 @@ Select whether this is either a : Form type: tickbox, textbox, textarea (larger 
 
 **Data Types:**
 
-This is the *type* of data to be stored in the Postgresql database. The default is *string* for textboxes, *bool* for tickboxes, *date* for date and *string* for dropdown options. You do not need to enter this field unless you specify a non-default type - for example *int* in dropdown menuus or *float* for textboxes. 
+This is the *type* of data to be stored in the Postgresql database. The default is *string* for textboxes, *bool* for tickboxes, *date* for date and *string* for dropdown options. You do not need to enter this field unless you specify a non-default type - for example *int* in dropdown menus or *float* for textboxes. 
 
 Allowed data types are *string*, *int*, *float*, *bool* and *date*.
 
@@ -60,7 +61,8 @@ For dropdown menus and radio buttons, this provides the list of options. Use com
 
 For shorthand, if the dropdown is a list of numbers a range can be used - for example *5-50* will list the numbers 5 to 50.
 
-![session_form_spreadsheet](uploads/eb5ce05e90bbc1f6b99b3de62ec63279/session_form_spreadhseet.png)
+![session_form_spreadhseet](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/524c79b5-2273-4614-b8b3-94512f2c5ad8)
+
 
 *Figure 2 - example of form* **CLICK ON IMAGE FOR LARGER VIEW**
 
@@ -139,13 +141,14 @@ See *Examples* for an example of *yn* special type.
 
 Then List the questions as before. The questions int he YES panel MUST be first, then list the questions for the No panel. All these questions must share the same dataname and have unique subnames. 
 
+![session_form_edit](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/c9a2f50f-f8f4-4190-912e-e80ef9a0a08b)
 
 
-![session_form_edit](uploads/3e3d678cc937d24e8ba701ee01e8723f/session_form_edit.png)
 
 *Figure 3: Subject Edit Form*
 
-![session_form_report](uploads/dd53a876950838c1ff71e4be624e852c/session_form_report.png)
+![session_form_report](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/939951a1-8514-46ac-9bfd-bf6c68f311e7)
+
 
 *Figure 4: Subject Report Form*
 
@@ -155,21 +158,23 @@ Then List the questions as before. The questions int he YES panel MUST be first,
 
 This example of a *yn* special type will create a section in the form, with the title *Neuropsychology Test*. If the question *Was the test completed?* is *Yes*, then a panel of questions appear, in this case just one question is in the *y* panel - *What was the score?*.
 
-![example_yn_spreadsheet_form_maker](uploads/7402ee23471b7209f69da6845ae7dfed/example_yn_spreadsheet_form_maker.png)
+![example_yn_spreadsheet_form_maker](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/d96a676b-42dc-4acf-b62a-38254408c64e)
+
 
 The header appears in bold - a subtitle - in the form. The questions will be stored in the database as *np_completed* and *np_scores*.  *What was the score?* will only appear if *Yes* is selected. You can have more questions appear - there is no limit on the number of questions in the *y* panel.
 
-
-![wiki_form_maker_yn_demo](uploads/ad3f5919f93afab06094c3647e19b617/wiki_form_maker_yn_demo.png)
+![wiki_form_maker_yn_demo](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/9538df80-5134-4cc7-b6e5-e4ced1611201)
 
 
 **Example of *Multipanel* Special Type**
 
-![mpexample](uploads/96da095ba99f04f915c26df08c0256bc/mpexample.png)
+![mpexample](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/8285d6e2-d906-4030-a392-865c9d1ac726)
+
 
 Using the above will result in:
 
-![mpform](uploads/9a2d7aefdec1f6f75c8c9a9828720734/mpform.png)
+![mpform](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/9321e0f7-df5a-43c6-a250-0e2bfda263db)
+
 
 
 ## Subforms:
@@ -178,11 +183,13 @@ Subforms are forms that can be created that can be referred to in other forms. T
 
 To create subforms, create forms as detailed above. In the *Form Details* sheet, put the form level as *subform*. Any subforms **must** come after any *subject* and *session* level forms.
 
-![subform_form_details_page_example](uploads/fbd7a401411a2762036611bcd1cf2c25/subform_form_details_page_example.png)
+![subform_form_details_page_example](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/db9d6d10-de3c-44df-b54a-9d880a909801)
+
 
 In the form referring to the subform, create an question and put *subform* under *Form Type*. Under the *options* column enter the subform name (from the *Name* column in the *Form Details* sheet. 
 
 In the following example, a yes/no question appears - '*test yn with subform*'. If *yes* is selected, a subform appears. This is the questions contained in the *Form3* - *Test Subform*
 
-![subform_form_example](uploads/46930dd7e874ecd640b04101b88945b4/subform_form_example.png)
+
+![subform_form_example](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/5bb4533f-9266-46d1-8192-a438b03607e3)
 
