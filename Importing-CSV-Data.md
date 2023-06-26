@@ -23,10 +23,9 @@ IDs need to be unique across the XNAT site, while label must be unique within a 
 
 <img width="351" alt="non-imaging_wiki_image1" src="https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/d9e80cd1-26ad-488f-93a8-be8614cfc181">
 
-
 Click on all the columns that appear in the corresponding *csv* file template:
 - (subject-level forms) select every field up to *subject_ID*. The rest are not required.
-- (session-level forms) select every field up to the . The rest are not required. 
+- (session-level forms) select every field up to the *imageSession_ID*. The rest are not required. 
 - click on *Submit* at the bottom.
 
 At the next screen, click on Browse, select your filled in csv file, and click on *Upload*. Select your project from the dropdown menu at the bottom of the screen. 
@@ -46,6 +45,14 @@ Ensure the data types match (for example, int, boolean, string). This is especia
 
 
 **Session-level forms:**
+
+For forms use the format:
+
+`ID, [data type names..], imageSession_ID`
+
+ID are the form label. imageSession_ID is the session the form belongs to. The session must exist beforehand.
+
+Ensure the data types match (for example, int, boolean, string). This is especially true for Dropdown menus etc. 
 
 
 
