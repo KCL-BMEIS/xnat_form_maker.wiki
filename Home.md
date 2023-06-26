@@ -64,7 +64,6 @@ cd xnat-form-maker
 xnat_name = xnat  // name of the server
 xnat_host = // url of server, eg: https://xnat.kcl.ac.uk
 xnat_home = // home directory of the tomcat user on the server - usually '/data/xnat/home' if XNAT is installed directly on the server.
-xnat_user = // name of tomcat user - usually 'xnat'
 xnat_version = // 1.8, 1.7.6 or 1.7.4
 ```
 
