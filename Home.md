@@ -78,7 +78,8 @@ The *xnat-form-maker* directory contains a template spreadsheet,  *plugin-spread
 
 *  Open the new xlsx file. Select sheet FormDetails. Fill in the schema name at the top (in red). No Spaces or underscores! In the example below, the schema name is *wikidemo*:
 
- ![formdetails_formmaker_demo](uploads/7fe1b9c1b01f0ff093aaf2ccb93ed031/formdetails_formmaker_demo.png)*
+
+![formdetails_formmaker_demo](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/4cd3f309-d169-4743-a34c-81e006c18ab1)
 
 
 * For each form, write the title, data name, description etc as example above. *Data Names* are the names as stored in the Postgresql database. These cannot contain spaces or special characters. You have to select whether this is subject or imaging session specific by typing *image* or *subject* in the *Extension/Level* column. 
