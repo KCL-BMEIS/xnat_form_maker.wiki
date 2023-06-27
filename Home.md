@@ -26,7 +26,7 @@ Multiple spreadsheets and RedCap dictionairies can be converted into plugins at 
 
 RedCap Datadictionaries in csv form can also be converted directly into XNAT plugins. **Most fields are converted directly, however the Calc field is not yet fully implemented in the XNAT Form Maker. If it is not able to convert the calc field, it is converted into a text field. Please read more [about REDCap conversion here](REDCap-Cconversion)**
 
-To install plugins on the server, place all the required spreadsheets into the *xlsx* folder and data dictionaries into the *redcap* folder, run the build script and restart tomcat. All the forms from all the spreadsheets and dictionaries will now be available from the XNAT user interface. 
+To install plugins on the server, place all the required spreadsheets into the *xlsx* folder and data dictionaries into the *redcap_dict* folder, run the build script and restart tomcat. All the forms from all the spreadsheets and dictionaries will now be available from the XNAT user interface. 
 
 If you are building the plugins on a separate server to your XNAT, then you will have to manually copy the generated plugins to your XNAT server plugins directory:
 
