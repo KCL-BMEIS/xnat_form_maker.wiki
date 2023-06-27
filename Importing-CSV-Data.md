@@ -23,6 +23,11 @@ IDs need to be unique across the XNAT site, while labels must be unique within a
 
 <img width="351" alt="non-imaging_wiki_image1" src="https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/d9e80cd1-26ad-488f-93a8-be8614cfc181">
 
+On the next screen, you must select the columns corresponding to data you wish to upload. For example:
+
+![selecting columns spreadsheet](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/ab1b48ff-2153-438e-8ada-613e15b22705)
+
+
 Click on all the columns that appear in the corresponding *csv* file template:
 - (subject-level forms) select every field up to *subject_ID*. The rest are not required.
 - (session-level forms) select every field up to the *imageSession_ID*. The rest are not required. 
