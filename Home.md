@@ -71,6 +71,8 @@ If you are not running on the same server, then *xnat_home* and *xnat_user* are 
 
 The *xnat-form-maker* directory contains a template spreadsheet,  *plugin-spreadhseet-template.xlsx*, that you can use to create plugins. There are several subfolders, including *xlxs* where spreadsheets to build are placed. The plugins are created in the folder *plugins*. 
 
+There are example spreadsheets in the *./examples* directory. 
+
 ## To create a new plugin
 
 * copy and rename the *plugin-spreadhseet-template.xlsx* and place in *xlsx* directory, for example:
