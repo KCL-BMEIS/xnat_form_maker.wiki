@@ -1,6 +1,6 @@
 The script generates a directory */data* containing *.csv* files for each form with the appropriate column headers required to upload non-imaging data into XNAT. You can paste your data into the *csv* files and upload into XNAT via the UI. 
 
-## Create Subjects:
+## Create Subjects
 
 You need the columns. Not all are required. Only ID and label are required, for example:
 
@@ -14,7 +14,7 @@ s3,,s3,,
 IDs need to be unique across the XNAT site, while label must be unique within a project.
 
 
-## Upload CSV for forms:
+## Upload CSV Data for Forms
 
 - Log into XNAT and select *Upload/Spreadsheet*.
 - You must select the form you wish to upload data, or select a previously used form. You may have to click on *Show All*.
