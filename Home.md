@@ -125,7 +125,7 @@ https://wiki.xnat.org/documentation/xnat-developer-documentation/working-with-xn
 
 ## Restricting a plugin to specific XNAT projects
 
-You are able to restrict the menu item *'Add XX Assessor'* of selected plugins using the option in the spreadsheet. For RedCap conversions, build the plugin, then place the script *plugins_restrict_project.sh* in the root directory of the plugin (*./plugins/TESTPLUGIN/* for example) and run it.
+The visibility of Forms can be restricted to certain projects.  The menu item *'Add XX Assessor'* of the plugin will be limited to these projects. For RedCap conversions, build the plugin, then place the script *plugins_restrict_project.sh* in the root directory of the plugin (*./plugins/TESTPLUGIN/* for example) and run it.
 
 To run:
 
