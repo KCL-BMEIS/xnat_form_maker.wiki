@@ -29,7 +29,7 @@ On the next screen, you must select the columns corresponding to data you wish t
 
 
 Click on all the columns that appear in the corresponding *csv* file template:
-- (subject-level forms) select every field up to *subject_ID*. The rest are not required.
+- (subject-level forms) select every field up to *subject_ID* (as per the example above). The rest are not required.
 - (session-level forms) select every field up to the *imageSession_ID*. The rest are not required. 
 - click on *Submit* at the bottom.
 
