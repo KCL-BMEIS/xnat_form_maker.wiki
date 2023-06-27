@@ -96,11 +96,9 @@ The *xnat-form-maker* directory contains a template spreadsheet,  *plugin-spread
 
 * The script will build the plugins and, if run on the XNAT server, place the plugins in the plugins directory ( deafult */data/xnat/home/plugins*). 
 
-If not, you will have to copy the plugin to the XNAT server. The plugin are created in the *plugins* folder. Each spreadsheet will create a seperate plugin. The plugin is named after the *schema* name specified in the spreadsheet. The plugin is a *.jar* file located in:
+If not, you will have to copy the plugin to the XNAT server. The plugin are created in the *plugins* folder. Each spreadsheet will create a separate plugin. The plugin is a *.jar* file is named after the *schema* name specified in the spreadsheet. The source code directory for each plugin is also included, in case you wish to manually modify and rebuild the plugin. 
 
-`/xnat-form-maker/plugins/[SCHEMA NAME]/build/libs/`
-
-Copy the plugin jar file (ignore the *bean* file also in the folder) to your xnat plugin directory of your XNAT server. Restart tomcat to finish installing the plugins.
+If required, copy the plugin jar file to your xnat plugin directory of your XNAT server. Restart tomcat to finish installing the plugins.
 
 https://wiki.xnat.org/documentation/xnat-administration/deploying-plugins-in-xnat
 
