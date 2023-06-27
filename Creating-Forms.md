@@ -15,7 +15,7 @@ If you would like the menu item to only appear in certain projects, fill in *B2*
 
 
 
-## Filling in Form sheets:
+## Filling in Form Sheets
 
 The form sheets describe the questions - the form elements and whether they are dropdown menus, text boxes, date boxes etc. The form elements are in the same order as they are listed in the spreadsheet. Therefore sections in the XNAT form must be grouped together in the spreadsheet.
 
@@ -74,7 +74,7 @@ Data fields cannot be removed from a form once it is installed in an XNAT. Howev
 Mark this column with an *'x'* or *'y'* to make this field required. 
 
 
-## Datatypes and Form Elements in detail:
+## Datatypes and Form Elements in detail
 
 The data types and form types permitted are:
 - **string:** textbox, textarea, dropdown
@@ -152,7 +152,7 @@ Then List the questions as before. The questions int he YES panel MUST be first,
 
 *Figure 4: Subject Report Form*
 
-## Examples:
+## Examples
 
 **Example of *yn* Special Type**
 
