@@ -152,6 +152,24 @@ Then List the questions as before. The questions int he YES panel MUST be first,
 
 *Figure 4: Subject Report Form*
 
+
+## Subforms:
+
+Subforms are forms that can be created that can be referred to in other forms. This is handy if you have large, repetitive subset of questions.
+
+To create subforms, create forms as detailed above. In the *Form Details* sheet, put the form level as *subform*. Any subforms **must** come after any *subject* and *session* level forms.
+
+![subform_form_details_page_example](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/db9d6d10-de3c-44df-b54a-9d880a909801)
+
+
+In the form referring to the subform, create an question and put *subform* under *Form Type*. Under the *options* column enter the subform name (from the *Name* column in the *Form Details* sheet. 
+
+In the following example, a yes/no question appears - '*test yn with subform*'. If *yes* is selected, a subform appears. This is the questions contained in the *Form3* - *Test Subform*
+
+
+![subform_form_example](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/5bb4533f-9266-46d1-8192-a438b03607e3)
+
+
 ## Examples
 
 **Example of *yn* Special Type**
@@ -177,19 +195,4 @@ Using the above will result in:
 
 
 
-## Subforms:
-
-Subforms are forms that can be created that can be referred to in other forms. This is handy if you have large, repetitive subset of questions.
-
-To create subforms, create forms as detailed above. In the *Form Details* sheet, put the form level as *subform*. Any subforms **must** come after any *subject* and *session* level forms.
-
-![subform_form_details_page_example](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/db9d6d10-de3c-44df-b54a-9d880a909801)
-
-
-In the form referring to the subform, create an question and put *subform* under *Form Type*. Under the *options* column enter the subform name (from the *Name* column in the *Form Details* sheet. 
-
-In the following example, a yes/no question appears - '*test yn with subform*'. If *yes* is selected, a subform appears. This is the questions contained in the *Form3* - *Test Subform*
-
-
-![subform_form_example](https://github.com/KCL-BMEIS/xnat_form_maker/assets/74711440/5bb4533f-9266-46d1-8192-a438b03607e3)
 
