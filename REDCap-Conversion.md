@@ -1,6 +1,6 @@
-The form-maker is able to convert REDCap data dictionairies with some limitations. Certain aspects are not implemented as of yet, including:
+The form-maker is able to convert REDCap data dictionaries with some limitations. Certain aspects are not implemented as of yet, including:
 
-- **Cross-form references.** If a calculation or branch references data from a seperate form, it is ignored. The datatype is still created but will be a textbox in the form. 
+- **Cross-form references.** If a calculation or branch references data from a separate form, it is ignored. The datatype is still created but will be a textbox in the form. 
 - **Complex Calculations** - any complex calculations are replaced with a textbox in the form. Simple *datediffs* and *sums* are calculated.
 
 XNAT uses Apache Velocity HTML templating to generate the screens. To customise the generated plugin, you can edit the screens:
