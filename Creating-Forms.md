@@ -153,7 +153,7 @@ Then List the questions as before. The questions int he YES panel MUST be first,
 *Figure 4: Subject Report Form*
 
 
-## Subforms:
+## Subforms
 
 Subforms are forms that can be created that can be referred to in other forms. This is handy if you have large, repetitive subset of questions.
 
