@@ -86,7 +86,7 @@ There are example spreadsheets in the *./examples* directory.
 
 * If you wish the forms to be visible in only a specific project, fill in the *Restrict to Project* field. This will be a wildcard entry, meaning the forms will be visible on any project with project IDs containing this.
 
-* For each form, write the title, data name, description etc as example above. *Data Names* are the names as stored in the Postgresql database. These cannot contain spaces or special characters. You have to select whether this is subject or imaging session specific by typing *image* or *subject* in the *Extension/Level* column. *Subforms* are a special type explained [here](Creating-Forms).
+* For each form, write the title, data name, description etc as example above. *Data Names* are the names as stored in the Postgresql database. These cannot contain spaces or special characters. You have to select whether this is subject or imaging session specific by typing *image* or *subject* in the *Extension/Level* column. *Subforms* are a special type explained [here](Creating-Forms#subforms).
 
 * For each form, fill in corresponding sheet (form1, etc). See [How to Create Forms](Creating-Forms)
 
