@@ -35,7 +35,7 @@ https://wiki.xnat.org/documentation/xnat-administration/deploying-plugins-in-xna
 **Test your plugin on a test XNAT server before installing on a live XNAT, to ensure everything is as expected.**
 
 
-## Installation:
+## Installation
 
 * Install on the same server as XNAT, if possible.
 
@@ -71,7 +71,7 @@ If you are not running on the same server, then *xnat_home* and *xnat_user* are 
 
 The *xnat-form-maker* directory contains a template spreadsheet,  *plugin-spreadhseet-template.xlsx*, that you can use to create plugins. There are several subfolders, including *xlxs* where spreadsheets to build are placed. The plugins are created in the folder *plugins*. 
 
-## To create a new plugin:
+## To create a new plugin
 
 * copy and rename the *plugin-spreadhseet-template.xlsx* and place in *xlsx* directory, for example:
 
@@ -106,7 +106,7 @@ https://wiki.xnat.org/documentation/xnat-administration/deploying-plugins-in-xna
 When you have installed the plugin, you can then upload data in bulk using generated *csv* files - read [Importing data using CSV files](Importing-CSV-data)
 
 
-## Updating Plugins:
+## Updating Plugins
 
 ***Once a datatype has been installed on an XNAT instance, it cannot be deleted.*** You can add questions to a form, rerunning *v17.py* and restarting tomcat, which will update the plugin. If you wish to remove a question that already exists in an XNAT installation, you can put '*x*' in the *hide* column - it will keep the datatype in the database, but it will not display the question in the edit and report forms.
 
@@ -122,7 +122,7 @@ For more information:
 
 https://wiki.xnat.org/documentation/xnat-developer-documentation/working-with-xnat-plugins/developing-xnat-plugins
 
-## Restricting a plugin to specific XNAT projects:
+## Restricting a plugin to specific XNAT projects
 
 You are able to restrict the menu item *'Add XX Assessor'* of selected plugins using the option in the spreadsheet. For RedCap conversions, build the plugin, then place the script *plugins_restrict_project.sh* in the root directory of the plugin (*./plugins/TESTPLUGIN/* for example) and run it.
 
