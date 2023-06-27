@@ -90,7 +90,7 @@ There are example spreadsheets in the *./examples* directory.
 
 * For each form, fill in corresponding sheet (form1, etc). See [How to Create Forms](Creating-Forms)
 
-* Place RedCap data dictionaries in the *./redcap_dict/* directory. The name of the generated XNAT schema will be the name of the file. Rename the file if necessary. 
+* Place RedCap data dictionaries in the *./redcap_dict/* directory. The name of the generated XNAT schema will be the name of the file. Rename the file if necessary. Ensure the filename contains no special characters, underscores etc.
 
 * When all the forms have been created, run:
 
