@@ -61,7 +61,7 @@ cd xnat-form-maker
 
 ```
 [xnat]
-xnat_name = xnat  // name of the server
+xnat_name = xnat  // name of the XNAT site
 xnat_host = // url of server, eg: https://xnat.kcl.ac.uk
 xnat_home = // home directory of the tomcat user on the server - usually '/data/xnat/home' if XNAT is installed directly on the server.
 xnat_version = // 1.8, 1.7.6 or 1.7.4
@@ -96,7 +96,7 @@ There are example spreadsheets in the *./examples* directory.
 
 `python3 makeforms.py`
 
-* The script will build the plugins and, if run on the XNAT server, place the plugins in the plugins directory ( deafult */data/xnat/home/plugins*). 
+* The script will build the plugins and, if run on the XNAT server, place the plugins in the plugins directory ( default */data/xnat/home/plugins*). 
 
 If not, you will have to copy the plugin to the XNAT server. The plugin are created in the *plugins* folder. Each spreadsheet will create a separate plugin. The plugin is a *.jar* file is named after the *schema* name specified in the spreadsheet. The source code directory for each plugin is also included, in case you wish to manually modify and rebuild the plugin. 
 
