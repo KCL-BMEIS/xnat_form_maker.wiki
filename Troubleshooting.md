@@ -17,8 +17,7 @@ If there are issues building with OpenJDK, try running within a docker container
 docker pull  tomcat:9-jdk8-temurin-focal 
 docker run -it -v /path/to/xnat_form_maker/plugins:/plugins tomcat:9-jdk8-temurin-focal /bin/bash
 then:
-cd /plugins/PLUGIN
-./gradlew clean jar
+cd /plugins/[PLUGIN NAME] && ./gradlew clean jar
 ```
 
 
